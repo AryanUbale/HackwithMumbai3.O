@@ -1,0 +1,7 @@
+{
+  "/profile/page": "app/profile/page.js",
+  "/analytics/page": "app/analytics/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/page": "app/page.js",
+  "/explore/page": "app/explore/page.js"
+}
